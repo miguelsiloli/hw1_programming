@@ -212,8 +212,12 @@ def display_scorecard(card: dict[str, int | None]) -> None:
     print(f"Upper Total:\t{upper_total}")
     print(f"Bonus:\t\t{bonus}")
     print("-------------------------")
+
+
     for cat in ['three_of_a_kind', 'four_of_a_kind', 'full_house', 'four_straight', 'five_straight', 'yahtzee', 'chance']:
         print(f"{cat.replace('_', ' ').title()}:\t{card.get(cat, '')}")
+
+        
     print("-------------------------")
     print(f"Total Score:\t{total_score}")
 
